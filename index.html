@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Для моего Тимоши ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Звёздный фон -->
+    <canvas id="starCanvas"></canvas>
+
+    <!-- КНОПКА ВНИЗУ СПРАВА (как в прошлых вариантах) -->
+    <div class="music-player">
+        <button id="playMusicBtn" class="music-btn">🎵 Включить музыку</button>
+    </div>
+
+    <!-- Основной блок -->
+    <div class="container">
+        <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">love.exe --для_тебя</span>
+        </div>
+
+        <div class="terminal-body">
+            <div class="heart-terminal" id="heartIcon">❤️</div>
+            <h1>console.log("<span id="typingTitle">Мой любимый Тимоша</span>");</h1>
+            <p class="subtitle">// Ты — центр моей вселенной</p>
+
+            <div class="card">
+                <div class="code-comment">// ❤️ Признание ❤️</div>
+                <div id="loveMessage" class="message">const love = "Загрузка...";</div>
+                <button id="newMessageBtn" class="btn">
+                    <span>💻</span> love.reload() <span>❤️</span>
+                </button>
+            </div>
+
+            <div class="counter">
+                <p>🪐 <span id="clickCount">0</span> раз я сказала о любви сегодня 🪐</p>
+            </div>
+
+            <div class="code-block">
+                <pre>
+<span class="keyword">function</span> <span class="function">howMuchILoveYou</span>() {
+    <span class="keyword">return</span> <span class="string">"Бесконечно, Тимоша ❤️"</span>;
+}
+                </pre>
+            </div>
+
+            <footer>
+                <p>✨ git commit -m "Люблю тебя, Тимоша" ✨</p>
+                <p class="date" id="currentDate"></p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Аудио -->
+    <audio id="bgMusic" src="muz.mp3" preload="auto" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
